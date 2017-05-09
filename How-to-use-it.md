@@ -1,0 +1,1 @@
+write a tutorial on how to run it on operatv's developer menu
